@@ -1,6 +1,8 @@
-ownerdomain=trtechmedia.com
+OWNERDOMAIN=trtechmedia.com
 
 google.com, pub-7742349343247683, DIRECT, f08c47fec0942fa0
+unity.com, 145852880, DIRECT, 96cabb5fbdde37a7
+ironsrc.com, 705625, DIRECT, 21188a9975a94366
 
 media.net, 8CUUQ286L, RESELLER
 appads.in, 106246, RESELLER
@@ -126,7 +128,6 @@ start.io, 197760873, RESELLER
 pubmatic.com, 167188, RESELLER, 5d62403b186f2ace
 google.com, pub-2923085774557613, RESELLER, f08c47fec0942fa0
 prado.co, 14260, RESELLER
-unity.com, 145852880, DIRECT, 96cabb5fbdde37a7
 openx.com, 565175463, RESELLER, 6a698e2ec38604c6
 e-planning.net, 6a7f877127485fdb, RESELLER, c1ba615865ed87b2
 pubmatic.com, 160456, RESELLER, 5d62403b186f2ace
