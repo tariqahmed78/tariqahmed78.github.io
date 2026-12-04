@@ -1653,3 +1653,5 @@ body{animation:page-fade .35s ease}
   .cat-btn{min-height:40px;padding-inline:.95rem}
   .product-tags span{font-size:.75rem}
 }
+
+.about-body p a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
