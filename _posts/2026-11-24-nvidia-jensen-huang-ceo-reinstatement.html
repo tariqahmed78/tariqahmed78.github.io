@@ -29,7 +29,7 @@ search_keywords: ["Nvidia CEO reinstatement", "Jensen Huang returns to Nvidia", 
 {% assign modified = page.modified_at | date_to_xmlschema %}
 <title>{{ page.title | escape }}</title>
 <meta name="description" content="{{ page.summary | escape }}">
-<meta name="author" content="TR Tech Media">
+<meta name="author" content="Tariq Ahmed">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="{{ canonical_url }}">
 <meta property="og:type" content="article">
@@ -80,7 +80,7 @@ search_keywords: ["Nvidia CEO reinstatement", "Jensen Huang returns to Nvidia", 
         {"@type": "Person", "name": "Jensen Huang"},
         {"@type": "Organization", "name": "NVIDIA", "tickerSymbol": "NASDAQ: NVDA"}
       ],
-      "author": {"@type": "Organization", "name": "TR Tech Media", "url": "https://trtechmedia.com/about.html"},
+      "author": {"@type": "Person", "name": "Tariq Ahmed", "url": "https://trtechmedia.com/author-tariq-ahmed.html"},
       "publisher": {
         "@type": "Organization",
         "name": "TR Tech Media",
@@ -103,8 +103,8 @@ search_keywords: ["Nvidia CEO reinstatement", "Jensen Huang returns to Nvidia", 
 <link rel="apple-touch-icon" href="favicon-180.png?v=brand-1">
 <script src="theme.js?v=appearance-1"></script>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&amp;family=Source+Serif+4:ital,wght@0,500;0,600;0,700;1,500&amp;display=swap">
-<link rel="stylesheet" href="style.css?v=audit-2026-12">
-<link rel="stylesheet" href="editorial.css?v=audit-2026-12">
+<link rel="stylesheet" href="style.css?v=seo-2026-12">
+<link rel="stylesheet" href="editorial.css?v=seo-2026-12">
 </head>
 <body>
 <header class="site-header">
@@ -150,7 +150,7 @@ search_keywords: ["Nvidia CEO reinstatement", "Jensen Huang returns to Nvidia", 
       <h1 id="article-title">{{ page.title | escape }}</h1>
       <p class="article-deck">Huang’s return sent the AI chipmaker to $165.05 and lifted tech stocks. Nvidia’s board is continuing its investigation and adding new export-control oversight.</p>
       <div class="article-meta">
-        <a href="/about.html">TR Tech Media</a>
+        <a class="byline" href="/author-tariq-ahmed.html" rel="author">By Tariq Ahmed</a>
         <time datetime="{{ published }}">{{ page.date | date: "%-d %B %Y" }}</time>
         <span>{{ page.reading_time }} min read</span>
       </div>
