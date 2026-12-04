@@ -1633,3 +1633,23 @@ body{animation:page-fade .35s ease}
   .article-header h1 { font-size: clamp(1.6rem, 6vw, 2rem); }
   .article-body h2 { font-size: 1.3rem; }
 }
+
+/* ===== Site audit fixes (Dec 2026) ===== */
+/* Post pages: align title block with the article text column on desktop */
+.article-header.wrap{max-width:calc(680px + 3rem)}
+@media (max-width:768px){
+  /* consistent side gutters for article text */
+  .article-body{padding-left:max(1rem,env(safe-area-inset-left));padding-right:max(1rem,env(safe-area-inset-right))}
+  /* readable small labels */
+  .article-meta{font-size:.8rem}
+  .eyebrow{font-size:.75rem}
+  .tag{font-size:.75rem}
+  /* comfortable tap targets (>= 40px) */
+  .footer-links{gap:.25rem .9rem}
+  .footer-links a,.footer-bottom a{min-height:40px;display:inline-flex;align-items:center}
+  .link-accent{min-height:40px}
+  a.tag{min-height:36px;display:inline-flex;align-items:center}
+  .article-breadcrumb a{display:inline-block;padding-block:.5rem}
+  .cat-btn{min-height:40px;padding-inline:.95rem}
+  .product-tags span{font-size:.75rem}
+}

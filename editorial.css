@@ -444,3 +444,18 @@
   border: 1px solid var(--border);
   border-radius: .65rem;
 }
+
+/* ===== Site audit fixes (Dec 2026) ===== */
+/* Meta separators: works for <time> + <span> as well as <span> + <span> */
+.editorial-meta > * + *::before{content:"·";color:inherit;margin-right:.38rem}
+.editorial-meta > span + span::before{content:"·"}
+/* Homepage: stop the highlighted card from stretching to the full height of the long
+   "Latest posts" list (it was ~1500px tall on desktop). Keep it sticky alongside instead. */
+@media (min-width:721px){
+  .editorial-lead-grid{align-items:start}
+  .editorial-hero{position:sticky;top:96px;height:clamp(26rem,44vw,36rem);min-height:0}
+}
+@media (max-width:720px){
+  /* stronger overlay so the headline stays readable over busy cover images */
+  .editorial-hero::before{background:linear-gradient(0deg,#070a14 0%,rgba(7,10,20,.9) 42%,rgba(7,10,20,.15) 80%)}
+}
