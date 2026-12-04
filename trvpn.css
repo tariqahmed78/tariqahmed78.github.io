@@ -1,0 +1,74 @@
+/* TRVPN product + policy pages */
+.trvpn{--v-cyan:#22d3ee;--v-blue:#3b82f6;--v-deep:#07111f;--v-line:var(--border-s);max-width:1120px;margin:auto;padding:0 24px;color:var(--text)}
+.trvpn .kicker{font:700 .75rem 'Outfit',sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);display:block;margin-bottom:16px}
+.trvpn .hero{position:relative;margin:28px 0 0;padding:64px 48px;border-radius:36px;overflow:hidden;color:#eaf6ff;background:radial-gradient(ellipse at 15% 10%,#12406b 0,transparent 55%),radial-gradient(ellipse at 90% 90%,#0e5d73 0,transparent 50%),linear-gradient(160deg,#0a1a2f,#060d18);display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center;box-shadow:0 30px 80px #0b16284d}
+.trvpn .hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(#ffffff08 1px,transparent 1px),linear-gradient(90deg,#ffffff08 1px,transparent 1px);background-size:36px 36px;mask-image:radial-gradient(ellipse at center,#000 30%,transparent 75%);pointer-events:none}
+.trvpn .hero>*{position:relative}
+.trvpn .hero .kicker{color:var(--v-cyan)}
+.trvpn h1{font-size:clamp(2.4rem,5vw,4.3rem);line-height:1.05;letter-spacing:-.045em;margin:0 0 22px;color:#fff}
+.trvpn h1 em{font-style:normal;background:linear-gradient(90deg,#67e8f9,#60a5fa);-webkit-background-clip:text;background-clip:text;color:transparent}
+.trvpn .lead{font-size:1.12rem;line-height:1.8;color:#b9cbe0;max-width:56ch}
+.trvpn .actions{display:flex;gap:12px;flex-wrap:wrap;margin:28px 0 18px}
+.trvpn .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:14px;font-weight:600;text-decoration:none;background:linear-gradient(135deg,#06b6d4,#2563eb);color:#fff;border:0;box-shadow:0 10px 28px #0ea5e94d}
+.trvpn .btn-ghost{background:#ffffff12;border:1px solid #ffffff33;box-shadow:none;color:#eaf6ff}
+.trvpn .btn[aria-disabled="true"]{opacity:.75;cursor:default}
+.trvpn .hero small{color:#8ea6bf;font-size:.85rem}
+.trvpn .hero-badge{display:inline-flex;align-items:center;gap:8px;border:1px solid #22d3ee55;background:#22d3ee14;color:#a5f3fc;border-radius:99px;padding:6px 14px;font-size:.8rem;margin-bottom:22px}
+.trvpn .hero-badge i{width:8px;height:8px;border-radius:50%;background:#22d3ee;box-shadow:0 0 10px #22d3ee;animation:trv-pulse 2s infinite}
+@keyframes trv-pulse{50%{opacity:.35}}
+.trvpn .shield svg{display:block;width:100%;max-width:440px;margin:auto;height:auto}
+.trvpn .orbit{transform-origin:260px 260px;animation:trv-spin 40s linear infinite}
+@keyframes trv-spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.trvpn .orbit,.trvpn .hero-badge i{animation:none}}
+.trvpn .band{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin:28px 0 8px}
+.trvpn .band div{padding:20px 22px;border:1px solid var(--v-line);border-radius:20px;background:var(--surface)}
+.trvpn .band strong{display:block;font-size:1.1rem;margin-bottom:4px}
+.trvpn .band span{color:var(--text-dim);font-size:.88rem;line-height:1.5}
+.trvpn section{padding:52px 0}
+.trvpn h2{font-size:clamp(1.7rem,3vw,2.5rem);line-height:1.2;margin-bottom:14px}
+.trvpn .sub{color:var(--text-dim);max-width:62ch;line-height:1.8;margin-bottom:30px}
+.trvpn .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.trvpn .feat{padding:28px;border-radius:24px;background:var(--surface);border:1px solid var(--v-line);transition:transform .25s,border-color .25s,box-shadow .25s}
+.trvpn .feat:hover{transform:translateY(-4px);border-color:#06b6d4;box-shadow:0 18px 40px #0ea5e91f}
+.trvpn .feat .ic{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;background:linear-gradient(135deg,#06b6d4,#2563eb);color:#fff;margin-bottom:18px}
+.trvpn .feat .ic svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.trvpn .feat h3{font-size:1.18rem;margin-bottom:10px}
+.trvpn .feat p{color:var(--text-dim);line-height:1.7;font-size:.96rem;margin:0}
+/* Image placeholders — replace with real <img> tags in a later update */
+.trvpn .ph{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-align:center;border:2px dashed var(--v-line);border-radius:24px;background:repeating-linear-gradient(45deg,transparent 0 14px,rgba(var(--glow-rgb),.04) 14px 28px),var(--bg2);color:var(--text-dim);font-size:.88rem;padding:20px}
+.trvpn .ph svg{width:36px;height:36px;fill:none;stroke:currentColor;stroke-width:1.6;opacity:.7}
+.trvpn .ph b{font-weight:600;color:var(--text)}
+.trvpn .shots{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;max-width:860px;margin:auto}
+.trvpn .shots .ph{aspect-ratio:9/19;border-radius:34px}
+.trvpn .ph.wide{aspect-ratio:16/7;margin-top:22px}
+.trvpn .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;counter-reset:s}
+.trvpn .step{padding:26px;border-radius:22px;border:1px solid var(--v-line);background:var(--surface);position:relative}
+.trvpn .step::before{counter-increment:s;content:"0" counter(s);font:700 .8rem 'Outfit',sans-serif;letter-spacing:.14em;color:#0891b2;display:block;margin-bottom:12px}
+.trvpn .step h3{font-size:1.1rem;margin-bottom:8px}.trvpn .step p{color:var(--text-dim);line-height:1.7;margin:0;font-size:.95rem}
+.trvpn .note{padding:24px 28px;border-left:3px solid #06b6d4;background:var(--surface);border-radius:0 18px 18px 0;margin:8px 0 0;line-height:1.8}
+.trvpn .note p{margin:8px 0 0;color:var(--text-dim)}
+.trvpn .closing{padding:44px;border-radius:30px;color:#eaf6ff;background:linear-gradient(135deg,#0b2a4a,#0c4a5e);margin:20px 0 64px;text-align:center}
+.trvpn .closing h2{color:#fff}.trvpn .closing p{color:#b9cbe0;line-height:1.8;max-width:60ch;margin:0 auto}
+.trvpn .closing .actions{justify-content:center}.trvpn .closing a:not(.btn){color:#a5f3fc}
+/* Policy reading layout */
+.trvpn .hero.compact{grid-template-columns:1fr;padding:56px 48px}
+.trvpn .meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}
+.trvpn .meta span{border:1px solid #ffffff2e;border-radius:99px;padding:6px 14px;font-size:.82rem;color:#cfe3f5;background:#ffffff0d}
+.trvpn .reading{max-width:780px;margin:40px auto 0;font-size:1.04rem}
+.trvpn .reading h2{font-size:1.65rem;margin:46px 0 14px;scroll-margin-top:90px}
+.trvpn .reading h3{font-size:1.15rem;margin:26px 0 10px}
+.trvpn .reading p{line-height:1.85;margin-bottom:16px}
+.trvpn .reading ul{padding-left:22px;margin:12px 0 22px}.trvpn .reading li{line-height:1.8;padding:6px 0}
+.trvpn .reading a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.trvpn .toc{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 10px}
+.trvpn .toc a{padding:8px 12px;border:1px solid var(--v-line);border-radius:10px;font-size:.85rem;text-decoration:none!important;color:var(--text)!important}
+.trvpn .contact-card{display:grid;grid-template-columns:auto 1fr;gap:10px 22px;padding:24px 28px;border:1px solid var(--v-line);border-radius:20px;background:var(--surface);margin:16px 0}
+.trvpn .contact-card dt{font-weight:600;color:var(--text-dim)}
+.trvpn .contact-card dd{margin:0;overflow-wrap:anywhere}
+.trvpn code{font-size:.88em;overflow-wrap:anywhere}
+/* Product-list card */
+.trvpn-mark{width:80px;height:80px;border-radius:18px;display:grid;place-items:center;background:linear-gradient(145deg,#0a1a2f,#0e5d73);box-shadow:0 0 16px #0ea5e933;flex-shrink:0}
+.trvpn-mark svg{width:46px;height:46px}
+.trvpn-card{border-color:#06b6d455!important}
+@media(max-width:900px){.trvpn .grid{grid-template-columns:repeat(2,minmax(0,1fr))}.trvpn .band{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:760px){.trvpn{padding:0 16px}.trvpn .hero,.trvpn .hero.compact{grid-template-columns:1fr;padding:38px 24px;border-radius:26px;gap:16px}.trvpn .shield{order:-1;max-width:260px;margin:auto}.trvpn .grid,.trvpn .steps{grid-template-columns:1fr}.trvpn .band{grid-template-columns:1fr}.trvpn .shots{grid-template-columns:repeat(3,1fr);gap:10px}.trvpn .shots .ph{border-radius:20px;font-size:.72rem;padding:8px}.trvpn .shots .ph svg{width:24px;height:24px}.trvpn section{padding:34px 0}.trvpn .closing{padding:28px 20px}.trvpn .actions .btn{flex:1}.trvpn .contact-card{grid-template-columns:1fr;gap:2px}.trvpn .contact-card dd{margin-bottom:10px}.trvpn-mark{width:60px;height:60px;border-radius:14px}.trvpn-mark svg{width:34px;height:34px}}
