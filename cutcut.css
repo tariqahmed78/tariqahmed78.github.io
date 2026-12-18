@@ -1,0 +1,77 @@
+/* CutCutCuttttt product + policy pages */
+.ccc{--c-orange:#ff8a1f;--c-red:#e5383b;--c-gold:#ffc23d;--c-line:var(--border-s);max-width:1120px;margin:auto;padding:0 24px;color:var(--text)}
+.ccc a:not(.btn){text-decoration-thickness:1px;text-underline-offset:4px}
+.ccc .kicker{font:700 .75rem 'Outfit',sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--c-red);display:block;margin-bottom:16px}
+[data-theme="dark"] .ccc .kicker{color:var(--c-orange)}
+.ccc .hero{position:relative;margin:28px 0 0;padding:56px 48px;border-radius:36px;overflow:hidden;color:#fff7ee;background:radial-gradient(ellipse at 85% 8%,#ffcf7a 0,transparent 42%),radial-gradient(ellipse at 10% 95%,#8b5cf6 0,transparent 48%),linear-gradient(160deg,#3b1d5c 0%,#7a2e5a 45%,#d9622b 100%);display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;box-shadow:0 30px 80px #3b1d5c40}
+.ccc .hero.compact{grid-template-columns:1fr;padding:48px}
+.ccc .hero>*{position:relative}
+.ccc .hero .kicker{color:#ffe2b8}
+.ccc h1{font-size:clamp(2.4rem,5vw,4.3rem);line-height:1.05;letter-spacing:-.04em;margin:0 0 22px;color:#fff;overflow-wrap:anywhere}
+.ccc h1 em{font-style:normal;background:linear-gradient(90deg,#ffd166,#ff8a1f);-webkit-background-clip:text;background-clip:text;color:transparent}
+.ccc .lead{font-size:1.12rem;line-height:1.8;color:#ffe9d6;max-width:56ch}
+.ccc .hero p{color:#ffe9d6}
+.ccc .hero a:not(.btn){color:#fff}
+.ccc .actions{display:flex;gap:12px;flex-wrap:wrap;margin:28px 0 18px}
+.ccc .btn{white-space:nowrap;background:linear-gradient(135deg,#ff8a1f,#e5383b);min-height:48px;text-align:center;color:#fff;border:0}
+.ccc .btn-outline{background:#ffffff1f;color:#fff;border:1px solid #ffffff59}
+.ccc .closing .btn-outline{background:#ffffff1f}
+.ccc .status{display:inline-flex;align-items:center;gap:8px;font-size:.85rem;font-weight:600;padding:7px 14px;border-radius:99px;background:#00000033;border:1px solid #ffffff40;color:#fff}
+.ccc .status::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--c-gold);box-shadow:0 0 10px var(--c-gold)}
+.ccc .hero-phone{justify-self:center;width:min(100%,300px);aspect-ratio:1/2;border-radius:36px;padding:10px;background:#140b1f;box-shadow:0 30px 60px #0007,inset 0 0 0 2px #ffffff22;transform:rotate(3deg)}
+.ccc .hero-phone img{display:block;width:100%;height:100%;object-fit:cover;border-radius:28px}
+.ccc .band{border-block:1px solid var(--c-line);padding:24px 0;margin-top:40px;display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.ccc .band strong{display:block;font-size:1.15rem}.ccc .band span{color:var(--text-dim);font-size:.88rem}
+.ccc section{padding:48px 0}
+.ccc h2{font-size:clamp(1.7rem,3vw,2.5rem);margin-bottom:20px;line-height:1.2}
+.ccc h3{font-size:1.3rem;margin-bottom:12px}
+.ccc p{line-height:1.8;margin-bottom:16px}
+.ccc .section-lead{color:var(--text-dim);max-width:62ch}
+.ccc .shots{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px;margin-top:28px}
+.ccc .shots figure{margin:0}
+.ccc .shots a{display:block;border-radius:22px;overflow:hidden;background:#140b1f;padding:5px;box-shadow:0 14px 30px #0002;transition:transform .25s ease,box-shadow .25s ease}
+.ccc .shots a:hover{transform:translateY(-4px);box-shadow:0 20px 40px #0003}
+.ccc .shots img{display:block;width:100%;height:auto;aspect-ratio:1/2;object-fit:cover;border-radius:18px}
+.ccc .shots figcaption{font-size:.8rem;color:var(--text-dim);margin-top:10px;line-height:1.4;text-align:center}
+.ccc .tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.ccc .tile{padding:28px;border-radius:24px;background:var(--surface);border:1px solid var(--c-line)}
+.ccc .tile .num{color:var(--c-red);font-size:.8rem;font-weight:700;letter-spacing:.12em;display:block;margin-bottom:14px}
+[data-theme="dark"] .ccc .tile .num{color:var(--c-orange)}
+.ccc .tile p{color:var(--text-dim);margin:0}
+.ccc .worlds{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.ccc .worlds span{border:1px solid var(--c-line);border-radius:99px;padding:8px 14px;font-size:.88rem;background:var(--surface)}
+.ccc .note{padding:24px 28px;border-left:3px solid var(--c-orange);background:var(--surface);border-radius:0 18px 18px 0;margin:28px 0}
+.ccc .note p:last-child{margin-bottom:0}
+.ccc .closing{padding:36px;border-radius:26px;background:linear-gradient(135deg,#7a2e5a,#3b1d5c);color:#fff;margin:28px 0 60px}
+.ccc .closing h2{color:#fff}.ccc .closing a:not(.btn){color:#ffe2b8}
+/* policy reading */
+.ccc .reading{max-width:760px;margin:auto;padding-top:40px;font-size:1.06rem}
+.ccc .reading h2{margin-top:44px;font-size:1.7rem}
+.ccc .reading a{color:var(--accent);text-decoration:underline}
+.ccc .summary{border-left:4px solid var(--c-orange);padding:6px 0 6px 18px;margin:0 0 24px;font-weight:500}
+.ccc ul{padding-left:24px;margin:16px 0 26px}.ccc li{padding:5px 0;line-height:1.8}
+.ccc .toc{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 28px}.ccc .toc a{padding:8px 12px;border:1px solid var(--c-line);border-radius:10px;font-size:.875rem;text-decoration:none!important;color:var(--text)!important}
+.ccc .table-wrap{overflow-x:auto;margin:24px 0}
+.ccc table{border-collapse:collapse;width:100%;font-size:.95rem}
+.ccc th,.ccc td{text-align:left;padding:14px;border-bottom:1px solid var(--c-line);vertical-align:top}
+.ccc th{color:var(--accent)}
+.ccc code{font-size:.85em;overflow-wrap:anywhere}
+/* product card on products.html */
+.ccc-card{border-color:#ff8a1f55!important}
+.product-card.ccc-card img{object-fit:cover}
+@media(max-width:960px){.ccc .shots{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:760px){
+  .ccc{padding:0 16px}
+  .ccc .hero,.ccc .hero.compact{grid-template-columns:1fr;padding:36px 24px;border-radius:26px;gap:24px}
+  .ccc .hero-phone{width:min(70%,240px);transform:none}
+  .ccc .band{grid-template-columns:1fr;gap:14px}
+  .ccc .tiles{grid-template-columns:1fr}
+  .ccc .tile{padding:22px}
+  .ccc section{padding:32px 0}
+  .ccc .shots{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding-bottom:10px;margin-inline:-16px;padding-inline:16px}
+  .ccc .shots figure{flex:0 0 58%;scroll-snap-align:start}
+  .ccc .actions .btn{flex:1 1 auto;justify-content:center;padding-inline:18px}
+  .ccc .closing{padding:26px 20px}
+  .ccc .reading{font-size:1rem}
+  .ccc th,.ccc td{padding:10px}
+}
